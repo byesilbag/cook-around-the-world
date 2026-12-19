@@ -1,6 +1,4 @@
-# Cook Around the World
+# Postcard Kitchen (moved)
 
-Privacy policy and support pages for the Cook Around the World game (iOS).
-
-- Privacy: https://byesilbag.github.io/cook-around-the-world/privacy.html
-- Support: https://byesilbag.github.io/cook-around-the-world/support.html
+This game is now called Postcard Kitchen; its site lives at https://byesilbag.github.io/postcard-kitchen/.
+These pages stay here for older builds that still link to this address.
